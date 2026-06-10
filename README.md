@@ -1,16 +1,16 @@
-# NexusCart: End-to-End Retail Data Analytics Project
+# NexusCart Business Analytics Project
 
 ## Project Overview
 
-NexusCart is an end-to-end retail analytics project that demonstrates how raw sales data can be transformed into meaningful business insights using Excel, SQL, Python, and data visualization techniques.
+NexusCart Business Analytics Project is an end-to-end retail analytics solution that transforms raw sales data into actionable business insights using Excel, SQL, Python, and data visualization techniques.
 
-The project focuses on data cleaning, exploratory analysis, customer segmentation, sales performance tracking, and business intelligence reporting.
+The project focuses on data cleaning, exploratory data analysis, customer segmentation, sales performance monitoring, and business intelligence reporting to support data-driven decision-making.
 
 ---
 
 ## Tools & Technologies
 
-* Advanced Excel
+* Microsoft Excel
 * MySQL
 * Python (Pandas, Matplotlib)
 * Data Visualization
@@ -22,25 +22,25 @@ The project focuses on data cleaning, exploratory analysis, customer segmentatio
 
 ### 1. Excel Data Analysis
 
-* Validated and cleaned retail sales data
+* Cleaned and validated retail sales data
 * Performed data quality checks
 * Created Pivot Tables for sales analysis
-* Generated charts for revenue and customer insights
-* Used XLOOKUP for data mapping and validation
+* Generated revenue and customer insight charts
+* Applied XLOOKUP for data mapping and validation
 
 ### 2. SQL Data Analysis
 
-* Created database tables for retail sales data
-* Performed data querying and aggregation
-* Used GROUP BY, ORDER BY, and analytical SQL queries
+* Designed and managed retail sales database tables
+* Executed analytical SQL queries
+* Used GROUP BY, ORDER BY, and aggregation functions
 * Generated product-wise and customer-wise revenue insights
 
 ### 3. Python Analytics
 
-* Loaded and analyzed sales data using Pandas
+* Analyzed sales data using Pandas
 * Performed customer segmentation analysis
-* Generated revenue visualizations using Matplotlib
-* Identified top-performing customers and products
+* Created revenue visualizations using Matplotlib
+* Identified top-performing products and customers
 
 ### 4. Business Insights & Reporting
 
@@ -48,35 +48,32 @@ The project focuses on data cleaning, exploratory analysis, customer segmentatio
 * Customer Revenue Analysis
 * Sales Trend Analysis
 * Top 10 Customer Analysis
-* Customer Segmentation (VIP and At-Risk Customers)
+* Customer Segmentation (VIP & At-Risk Customers)
 
 ---
 
 ## Key Findings
 
-* Product P002 generated the highest revenue among all products.
-* Customer C013 was the highest revenue-generating customer.
-* Sales trend analysis helped identify peak sales periods.
-* Customer segmentation classified customers into VIP and At-Risk groups.
-* Top 10 customer analysis highlighted the most valuable customers for business growth.
+* Product **P002** generated the highest revenue among all products.
+* Customer **C013** was identified as the highest revenue-generating customer.
+* Sales trend analysis highlighted peak sales periods.
+* Customer segmentation successfully classified customers into VIP and At-Risk groups.
+* Top customer analysis revealed high-value customers contributing significantly to business growth.
 
 ---
 
 ## Project Structure
 
+```text
 NexusCart_Project
-
+│
 ├── Dataset
-
 ├── Excel_Work
-
 ├── SQL
-
 ├── Python
-
 ├── PowerBI
-
 └── Documentation
+```
 
 ---
 
@@ -92,8 +89,8 @@ NexusCart_Project
 
 ## Author
 
-Ekta Parmar
+Akansha Pandey
 
 B.Sc. Computer Science
 
-Data Analytics Enthusiast
+Data Analyst | SQL | Python | Power BI
